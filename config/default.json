@@ -1,0 +1,19 @@
+{
+  "timezone": "Asia/Taipei",
+  "day_session": {"start": "08:45", "end": "13:45"},
+  "night_session": {"start": "15:00", "end": "05:00"},
+  "holidays": [],
+  "day_volume_threshold": 2000,
+  "night_volume_threshold": 2000,
+  "day_price_threshold": 40,
+  "night_price_threshold": 40,
+  "cooldown_seconds": 180,
+  "yellow_stale_seconds": 5,
+  "red_stale_seconds": 15,
+  "heartbeat_stale_seconds": 20,
+  "max_tick_lateness_seconds": 5,
+  "telegram_chat_id": "",
+  "simulation_notifications": false,
+  "risk_notifications": false
+}
+

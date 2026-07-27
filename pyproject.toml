@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taiex-copilot"
+version = "0.1.0"
+description = "台指期盤中行情監控與資訊視覺化 MVP"
+requires-python = ">=3.9"
+dependencies = [
+  "streamlit>=1.32,<2",
+  "pandas>=2.0,<3",
+  "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+live = ["shioaji>=1.2,<2"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+taiex-worker = "taiex_copilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["taiex_copilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
